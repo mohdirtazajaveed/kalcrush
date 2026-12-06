@@ -2,3 +2,4 @@
 # Authorised sellers of ad inventory for apps published by Kal Crush.
 # The Google AdMob line (google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0) is added
 # here once the AdMob account is created.
+google.com, pub-7898095862655445, DIRECT, f08c47fec0942fa0
