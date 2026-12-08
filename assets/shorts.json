@@ -2,6 +2,18 @@
  "channel": "https://www.youtube.com/@KalCrush",
  "shorts": [
   {
+   "id": "U2CNs8OpkZY",
+   "title": "A new puzzle every single day",
+   "game": "Timber Escape",
+   "published": "2026-12-08T13:30:13+00:00"
+  },
+  {
+   "id": "AWApiJd8ecU",
+   "title": "It's finally HERE! Word Glow is out",
+   "game": "Word Glow",
+   "published": "2026-12-08T08:50:08+00:00"
+  },
+  {
    "id": "dggBpuHHwNU",
    "title": "Sound ON: wood on wood",
    "game": "Timber Escape",
@@ -60,18 +72,6 @@
    "title": "6 worlds. 500 levels. Which one is your favourite?",
    "game": "Block Glow",
    "published": "2026-11-30T07:30:21+00:00"
-  },
-  {
-   "id": "kGjMkfs4M4k",
-   "title": "Level 13 vs Level 481",
-   "game": "Word Glow",
-   "published": "2026-11-29T13:30:25+00:00"
-  },
-  {
-   "id": "T97N_R89kT0",
-   "title": "Find EVERY diamond",
-   "game": "Block Glow",
-   "published": "2026-11-29T07:30:21+00:00"
   }
  ]
 }
