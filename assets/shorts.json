@@ -2,6 +2,12 @@
  "channel": "https://www.youtube.com/@KalCrush",
  "shorts": [
   {
+   "id": "BeC6K6-gkcg",
+   "title": "When a word game saves your spelling test",
+   "game": "Word Glow",
+   "published": "2026-12-10T07:30:03+00:00"
+  },
+  {
    "id": "JLx0JBuUls8",
    "title": "Papa said \"no phones\"... then THIS happened",
    "game": "Word Glow",
@@ -66,12 +72,6 @@
    "title": "Free daily spin + rewards",
    "game": "Block Glow",
    "published": "2026-12-01T07:30:09+00:00"
-  },
-  {
-   "id": "_J1Jhw0qg7k",
-   "title": "Finishing a world feels like this",
-   "game": "Word Glow",
-   "published": "2026-11-30T13:30:10+00:00"
   }
  ]
 }
