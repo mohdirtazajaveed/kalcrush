@@ -4,13 +4,14 @@
 Runs in GitHub Actions (see .github/workflows/shorts.yml). Uses YouTube's
 public RSS feed for the channel's Shorts playlist, so no API key is needed.
 """
-import html, json, re, sys, urllib.request
+import html, json, re, sys, time, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 
 CHANNEL_ID = "UCPCmdyJC_ksK_rNjZSJxZuA"            # @KalCrush
 FEED = "https://www.youtube.com/feeds/videos.xml?playlist_id=UUSH" + CHANNEL_ID[2:]
 OUT = "assets/shorts.json"
 KEEP = 12
+FETCH_ATTEMPTS = 3
 NS = {"a": "http://www.w3.org/2005/Atom",
       "yt": "http://www.youtube.com/xml/schemas/2015",
       "m": "http://search.yahoo.com/mrss/"}
@@ -51,13 +52,30 @@ def parse(xml_text):
     return out[:KEEP]
 
 
+def fetch_feed():
+    req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 (kalcrush.online)"})
+    for attempt in range(FETCH_ATTEMPTS):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8")
+        except urllib.error.HTTPError as error:
+            if error.code != 429 and not 500 <= error.code < 600:
+                raise
+            if attempt == FETCH_ATTEMPTS - 1:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == FETCH_ATTEMPTS - 1:
+                raise
+        delay = 2 ** attempt
+        print(f"YouTube feed request failed; retrying in {delay}s.", file=sys.stderr)
+        time.sleep(delay)
+
+
 def main():
     if len(sys.argv) > 1:                          # local test: pass a saved feed file
         xml_text = open(sys.argv[1], encoding="utf-8").read()
     else:
-        req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 (kalcrush.online)"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            xml_text = r.read().decode("utf-8")
+        xml_text = fetch_feed()
     shorts = parse(xml_text)
     if not shorts:
         print("Feed had no Shorts; keeping the old file.")
