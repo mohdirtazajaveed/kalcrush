@@ -2,6 +2,12 @@
  "channel": "https://www.youtube.com/@KalCrush",
  "shorts": [
   {
+   "id": "CqqaCkPaCio",
+   "title": "Rusty just wants to get home for Christmas",
+   "game": "Timber Escape",
+   "published": "2026-12-24T12:30:03+00:00"
+  },
+  {
    "id": "KhTHEwbd9HY",
    "title": "BREAKING: a red block has ESCAPED",
    "game": "Timber Escape",
@@ -66,12 +72,6 @@
    "title": "POV: one puzzle and you miss your stop",
    "game": "Timber Escape",
    "published": "2026-12-04T13:30:08+00:00"
-  },
-  {
-   "id": "xaJTDd9AlRk",
-   "title": "Level 1 vs Level 500",
-   "game": "Timber Escape",
-   "published": "2026-12-03T13:30:32+00:00"
   }
  ]
 }
