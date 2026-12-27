@@ -2,6 +2,12 @@
  "channel": "https://www.youtube.com/@KalCrush",
  "shorts": [
   {
+   "id": "OcCMM4cralc",
+   "title": "Rusty's 4 escape plans (plan C went BAD)",
+   "game": "Timber Escape",
+   "published": "2026-12-27T12:30:01+00:00"
+  },
+  {
    "id": "P1gL3Lh6kr8",
    "title": "Rusty is LATE for work",
    "game": "Timber Escape",
@@ -66,12 +72,6 @@
    "title": "Sound ON: wood on wood",
    "game": "Timber Escape",
    "published": "2026-12-07T13:30:11+00:00"
-  },
-  {
-   "id": "YcRabetziE8",
-   "title": "\"Just one level, then sleep\"",
-   "game": "Timber Escape",
-   "published": "2026-12-06T13:30:20+00:00"
   }
  ]
 }
