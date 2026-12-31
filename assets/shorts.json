@@ -2,6 +2,12 @@
  "channel": "https://www.youtube.com/@KalCrush",
  "shorts": [
   {
+   "id": "VBizlA7wFXU",
+   "title": "Level 1 vs Level 500: the TRAINING ARC",
+   "game": "Timber Escape",
+   "published": "2026-12-31T12:30:14+00:00"
+  },
+  {
    "id": "Z0iDrqEneaQ",
    "title": "2 stars? Not good enough.",
    "game": "Timber Escape",
@@ -66,12 +72,6 @@
    "title": "When a word game saves your spelling test",
    "game": "Word Glow",
    "published": "2026-12-10T07:30:03+00:00"
-  },
-  {
-   "id": "JLx0JBuUls8",
-   "title": "Papa said \"no phones\"... then THIS happened",
-   "game": "Word Glow",
-   "published": "2026-12-09T07:30:39+00:00"
   }
  ]
 }
